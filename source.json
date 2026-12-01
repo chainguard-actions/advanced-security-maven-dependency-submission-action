@@ -4,8 +4,13 @@
   "version": "v6.0.0-fix",
   "commit_sha": "893a1d8754524d36719ec3502a3d3da6cc52a0f6",
   "url": "https://github.com/advanced-security/maven-dependency-submission-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/advanced-security/maven-dependency-submission-action/v6.0.0-fix/sha256-a31e1b190b07e5a40003fc59851bfdba2a7d775875d564c7681ecd406656ae5d.tar.gz",
+    "sha256": "a31e1b190b07e5a40003fc59851bfdba2a7d775875d564c7681ecd406656ae5d",
+    "size_bytes": 686933
+  }
 }
